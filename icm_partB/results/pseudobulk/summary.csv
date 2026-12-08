@@ -1,0 +1,17 @@
+cell_type,n_donors,n_nuclei,n_ICM,n_NF
+ Adipocyte,5,533,3.0,2.0
+ Cardiomyocyte I,15,31408,7.0,8.0
+ Cardiomyocyte II,1,182,1.0,
+ Endothelial I,15,13512,7.0,8.0
+ Endothelial II,15,4852,7.0,8.0
+ Endothelial III,1,671,,1.0
+ Epicardial,1,76,1.0,
+ Fibroblast,15,22480,7.0,8.0
+ Lymphatic endothelial,14,1412,7.0,7.0
+ Lymphocyte,15,1925,7.0,8.0
+ Macrophage,15,8986,7.0,8.0
+ Mast cell,1,44,,1.0
+ Neuronal,13,659,5.0,8.0
+ Pericyte,15,10565,7.0,8.0
+ Proliferating macrophage,4,186,,4.0
+ VSMC,15,1939,7.0,8.0

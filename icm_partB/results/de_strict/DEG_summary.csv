@@ -1,0 +1,11 @@
+"cell_type","n_donors","genes_tested","sig_cellbender","sig_both","up_in_ICM","down_in_ICM"
+" Cardiomyocyte I",15,11942,612,590,335,255
+" Endothelial I",15,6083,426,333,149,184
+" Endothelial II",15,3748,208,163,58,105
+" Fibroblast",15,8874,1543,1418,693,725
+" Lymphatic endothelial",14,1799,43,35,12,23
+" Lymphocyte",15,1563,0,0,0,0
+" Macrophage",15,6885,471,415,186,229
+" Neuronal",13,963,61,45,24,21
+" Pericyte",15,5890,109,94,43,51
+" VSMC",15,1687,97,67,15,52

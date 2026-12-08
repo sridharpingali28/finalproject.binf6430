@@ -1,0 +1,36 @@
+cellbender: nnz=91,851,344  max=2981  integer=True
+cellranger: nnz=106,964,347  max=3032  integer=True
+         disease     sex  age
+donor_id                     
+P1364        ICM  female   55
+P1579        ICM  female   47
+P1693        ICM    male   64
+P1703        ICM    male   55
+P1733        ICM  female   64
+P1773        ICM    male   59
+P1800        ICM  female   62
+P1452         NF  female   47
+P1650         NF    male   58
+P1690         NF  female   63
+P1716         NF  female   64
+P1739         NF    male   52
+P1763         NF    male   58
+P1785         NF  female   53
+P1801         NF    male   42
+ Adipocyte                     donors= 5 {'ICM': 3, 'NF': 2}
+ Cardiomyocyte I               donors=15 {'NF': 8, 'ICM': 7}
+ Cardiomyocyte II              donors= 1 {'ICM': 1}
+ Endothelial I                 donors=15 {'NF': 8, 'ICM': 7}
+ Endothelial II                donors=15 {'NF': 8, 'ICM': 7}
+ Endothelial III               donors= 1 {'NF': 1}
+ Epicardial                    donors= 1 {'ICM': 1}
+ Fibroblast                    donors=15 {'NF': 8, 'ICM': 7}
+ Lymphatic endothelial         donors=14 {'ICM': 7, 'NF': 7}
+ Lymphocyte                    donors=15 {'NF': 8, 'ICM': 7}
+ Macrophage                    donors=15 {'NF': 8, 'ICM': 7}
+ Mast cell                     donors= 1 {'NF': 1}
+ Neuronal                      donors=13 {'NF': 8, 'ICM': 5}
+ Pericyte                      donors=15 {'NF': 8, 'ICM': 7}
+ Proliferating macrophage      donors= 4 {'NF': 4}
+ VSMC                          donors=15 {'NF': 8, 'ICM': 7}
+Done.

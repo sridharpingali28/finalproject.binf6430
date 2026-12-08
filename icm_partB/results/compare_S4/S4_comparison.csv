@@ -1,0 +1,11 @@
+"cell_type","paper_sig","paper_sig_noBkg","our_sig","overlap","recall","precision","paper_genes_tested","same_direction","logFC_r"
+"Cardiomyocyte I",513,513,721,485,0.945,0.673,513,1,0.997
+"Endothelial I",472,457,450,398,0.843,0.884,472,1,0.998
+"Endothelial II",146,140,165,132,0.904,0.8,146,1,0.997
+"Fibroblast",1566,1525,1827,1466,0.936,0.802,1566,1,0.997
+"Lymphatic endothelial",33,30,32,28,0.848,0.875,33,1,0.997
+"Lymphocyte",0,0,0,0,0,0,0,NA,NA
+"Macrophage",428,415,441,363,0.848,0.823,428,1,0.994
+"Neuronal",47,40,45,41,0.872,0.911,47,1,0.997
+"Pericyte",128,116,135,111,0.867,0.822,128,1,0.997
+"VSMC",44,38,68,44,1,0.647,44,1,0.998
